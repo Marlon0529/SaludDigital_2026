@@ -19,7 +19,13 @@ pipeline {
 
         stage('2. Entorno virtual') {
             steps {
-                bat 'python -m venv venv'
+                // Python del usuario (el comando "python" del PATH de Jenkins apunta a la Microsoft Store)
+                bat '''
+                set "PY=%LOCALAPPDATA%\\Python\\pythoncore-3.15-64\\python.exe"
+                if not exist "%PY%" set "PY=py"
+                "%PY%" --version
+                "%PY%" -m venv venv
+                '''
                 bat 'venv\\Scripts\\python -m pip install --upgrade pip'
                 bat 'venv\\Scripts\\python -m pip install -r requirements.txt'
                 bat 'venv\\Scripts\\python -m ipykernel install --user --name python3'
