@@ -182,6 +182,6 @@ El `Jenkinsfile` define el pipeline:
 
 ```bash
 Proyecto desarrollado aplicando conceptos de Big Data, VS Code, Python, MongoDB y Jenkins.
-Jaime Llanos Bardales
+Marlon Alejandria Gonzales
 Fecha: 14.12.2026
 ```
