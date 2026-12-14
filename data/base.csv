@@ -1,0 +1,3 @@
+id_paciente,nombre,edad,sexo,distrito,servicio,fecha_atencion,monto
+P001,Ana Torres,34,F,Miraflores,Odontología,2024-11-15,150
+P002,Luis Pérez,42,M,Surco,Pediatría,2024-10-21,250
