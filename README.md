@@ -39,12 +39,10 @@ SaludDigital_2026/
 │   ├── pacientes_atendidos_por_servicio.png
 │   ├── distribución_por_sexo.png
 │   ├── distribución_de_edades.png
-│   ├── promedio_de_montos_por_distrito.png
-│   └── promedio_de_montos_por_distrito.csv
+│   └── promedio_de_montos_por_distrito.png
 │
 ├── ci/                                    # capturas de Jenkins (job_jenkins1..5.png)
 ├── git/                                   # capturas de los commits (1er..6to_commit.png)
-├── mongodb/                               # capturas de MongoDB Compass y de la carga
 │
 ├── scripts/
 │   ├── 1_Crear_Carpetas.ipynb
@@ -129,12 +127,6 @@ Genera **100 000 pacientes** simulados (12 distritos de Lima, 10 servicios, aten
 - Colección: **pacientes**
 - Inserción masiva con `insert_many` (98 000 documentos) e índice único sobre `id_paciente`
 - Consultas de verificación: `find_one`, filtro (`Cardiología` y `edad > 60`) y agregación (`$group`) de pacientes y monto promedio por servicio
-
-**Evidencias en MongoDB Compass** (carpeta `mongodb/`):
-
-![Compass](mongodb/mongodb_1_compass.png)
-![Carga desde el notebook](mongodb/mongodb_2_carga_notebook.png)
-![Agregación por servicio](mongodb/mongodb_3_agregacion.png)
 
 ### 🧩 Fase 6 – Visualización (`6_Reportes.ipynb`)
 
